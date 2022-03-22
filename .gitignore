@@ -51,3 +51,5 @@ projectFilesBackup/
 ._.DS_Store
 **/.DS_Store
 **/._.DS_Store
+config.bat
+node_modules
